@@ -1,5 +1,5 @@
 import "package:flutter/material.dart";
-import 'package:material_design_icons_flutter/material_design_icons_flutter.dart';
+import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:url_launcher/url_launcher.dart';
 import 'utils/SizeConfig.dart';
 
@@ -57,8 +57,8 @@ class _AboutUsState extends State<AboutUs> {
                   Column(
                     children: <Widget>[
                       ListTile(
-                        leading: Icon(
-                          MdiIcons.youtube,
+                        leading: FaIcon(
+                          FontAwesomeIcons.youtube,
                           color: Theme.of(context).iconTheme.color
                         ),
                         title: Text(
@@ -80,8 +80,8 @@ class _AboutUsState extends State<AboutUs> {
                       ),
                       Divider(),
                       ListTile(
-                        leading: Icon(
-                          MdiIcons.instagram,
+                        leading: FaIcon(
+                          FontAwesomeIcons.instagram,
                           color: Theme.of(context).iconTheme.color
                         ),
                         title: Text(
@@ -92,7 +92,7 @@ class _AboutUsState extends State<AboutUs> {
                         style: Theme.of(context).textTheme.bodySmall,
                         ),
                         trailing: Icon(
-                          MdiIcons.openInApp,
+                          Icons.open_in_new,
                           color: Theme.of(context).primaryIconTheme.color
                         ),
                         onTap:(){
@@ -103,8 +103,8 @@ class _AboutUsState extends State<AboutUs> {
                       ),
                       Divider(),
                       ListTile(
-                        leading: Icon(
-                          MdiIcons.facebook,
+                        leading: FaIcon(
+                          FontAwesomeIcons.facebook,
                           color: Theme.of(context).iconTheme.color
                         ),
                         title: Text(
@@ -115,7 +115,7 @@ class _AboutUsState extends State<AboutUs> {
                         style: Theme.of(context).textTheme.bodySmall,
                         ),
                         trailing: Icon(
-                          MdiIcons.thumbUp,
+                          Icons.thumb_up,
                           color: Theme.of(context).primaryIconTheme.color
                         ),
                         onTap: (){
@@ -126,8 +126,8 @@ class _AboutUsState extends State<AboutUs> {
                       ),
                       Divider(),
                       ListTile(
-                        leading: Icon(
-                          MdiIcons.twitter,
+                        leading: FaIcon(
+                          FontAwesomeIcons.twitter,
                           color: Theme.of(context).iconTheme.color
                         ),
                         title: Text(

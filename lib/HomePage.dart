@@ -2,6 +2,7 @@ import 'dart:async';
 import 'dart:io';
 import 'package:app_tracking_transparency/app_tracking_transparency.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
+import 'NewYearPoemScreen.dart';
 import 'data/AdService.dart';
 import 'data/Messages.dart';
 import 'package:cached_network_image/cached_network_image.dart';
@@ -175,8 +176,7 @@ class _HomePageState extends State<HomePage>
                                   MessageWidget3(
                                     headLine: "English",
                                     subTitle: Messages.english_data[2],
-                                    imagePath:
-                                        "http://www.andiwiniosapps.in/new_year/1.png",
+                                    imagePath:Images.images_path[1],
                                     color: Colors.orange,
                                     callback: () {
                                       print("English Message Clicked");
@@ -194,8 +194,7 @@ class _HomePageState extends State<HomePage>
                                       MessageWidget1(
                                         headLine: "हिंदी",
                                         subTitle: Messages.hindi_data[0],
-                                        imagePath:
-                                            "http://www.andiwiniosapps.in/new_year/2.png",
+                                        imagePath:Images.images_path[2],
                                         color: Colors.brown,
                                         callback: () {
                                           print("Hindi Clicked");
@@ -217,8 +216,7 @@ class _HomePageState extends State<HomePage>
                                       MessageWidget1(
                                           headLine: "Español",
                                           subTitle: Messages.spanish_data[6],
-                                          imagePath:
-                                              "http://www.andiwiniosapps.in/new_year/3.png",
+                                          imagePath:Images.images_path[3],
                                           color: Colors.deepOrangeAccent, 
                                           callback: () {  
                                             print("For All Clicked");
@@ -261,7 +259,7 @@ class _HomePageState extends State<HomePage>
                                           headLine: "Deutsche",
                                           subTitle: Messages.german_data[6],
                                           imagePath:
-                                              "http://www.andiwiniosapps.in/new_year/7.png",
+                                              Images.images_path[7],
                                           color: Colors.redAccent, callback: () {
                                             print("German Clicked");
                                           interstitialTag = "lang_german";
@@ -285,7 +283,7 @@ class _HomePageState extends State<HomePage>
                                             headLine: "français",
                                             subTitle: Messages.french_data[3],
                                             imagePath:
-                                                "http://www.andiwiniosapps.in/new_year/5.png",
+                                                Images.images_path[5],
                                             color: Colors.blueGrey, callback: () { 
                                               print("français Clicked");
                                             interstitialTag = "lang_french";
@@ -307,7 +305,7 @@ class _HomePageState extends State<HomePage>
                                           headLine: "Italiano",
                                           subTitle: Messages.italy_data[0],
                                           imagePath:
-                                              "http://www.andiwiniosapps.in/new_year/6.png",
+                                              Images.images_path[6],
                                           color: Colors.green.shade400, callback: () { 
                                             print("Italian Clicked");
                                           interstitialTag = "lang_italian";
@@ -330,7 +328,7 @@ class _HomePageState extends State<HomePage>
                                           headLine: "Português",
                                           subTitle: Messages.portugal_data[1],
                                           imagePath:
-                                              "http://www.andiwiniosapps.in/new_year/4.png",
+                                              Images.images_path[4],
                                           color: Colors.deepPurpleAccent, callback: () { 
                                             print("Portuguese Clicked");
                                           interstitialTag = "lang_portuguese";
@@ -1188,6 +1186,20 @@ class _HomePageState extends State<HomePage>
         ),
       ),
       drawer: MyDrawer(),
+      floatingActionButton: FloatingActionButton.extended(
+        onPressed: () {
+          Navigator.push(
+            context,
+            MaterialPageRoute(
+              builder: (_) => const NewYearPoemScreen(),
+            ),
+          );
+        },
+        icon: const Icon(Icons.auto_awesome),
+        label: const Text('AI Poem'),
+        backgroundColor: const Color(0xFF1B3B8B),
+        foregroundColor: Colors.white,
+      ),
     );
   }
 }

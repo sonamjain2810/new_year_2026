@@ -31,14 +31,8 @@ dependencies:
   flutter:
     sdk: flutter
 
-  # The following adds the Cupertino Icons font to your application.
-  # Use with the CupertinoIcons class for iOS style icons.
-  
-
-dev_dependencies:
-  flutter_test:
-    sdk: flutter
-
+  # Runtime dependencies — these MUST be here (not under dev_dependencies)
+  # otherwise they are not bundled into release builds.
   google_mobile_ads: any
   cupertino_icons: any
   google_fonts: any
@@ -52,19 +46,23 @@ dev_dependencies:
   dio: any
   cached_network_image: any
   app_tracking_transparency: any
-  material_design_icons_flutter: any
+  # material_design_icons_flutter 7.0.7296 breaks on modern Flutter (extends
+  # the now-`final` IconData). Replaced by font_awesome_flutter which is
+  # actively maintained and has the brand icons we need (fb/ig/yt/twitter).
+  font_awesome_flutter: any
   #facebook_app_events: any
   launch_review: any
   flutter_local_notifications: any
   flutter_datetime_picker: any
   intl: any
   firebase_storage: any
+  shared_preferences: any
 
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
   # The "flutter_lints" package below contains a set of recommended lints to
-  # encourage good coding practices. The lint set provided by the package is
-  # activated in the `analysis_options.yaml` file located at the root of your
-  # package. See that file for information about deactivating specific lint
-  # rules and activating additional ones.
+  # encourage good coding practices.
   flutter_lints: ^6.0.0
 
 # For information on the generic Dart part of this file, see the
